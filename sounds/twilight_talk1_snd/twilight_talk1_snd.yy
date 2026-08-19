@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"twilight_talk1_snd",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":1.88,
+  "name":"twilight_talk1_snd",
+  "parent":{
+    "name":"DeathScreen",
+    "path":"folders/DeathScreen.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"twilight_talk1_snd.wav",
+  "type":0,
+  "volume":1.0,
+}

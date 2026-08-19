@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"Laser_Death_snd",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":1.2093197,
+  "name":"Laser_Death_snd",
+  "parent":{
+    "name":"Sweetie Puncher 2",
+    "path":"Sweetie Puncher 2.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Laser_Death_snd.mp3",
+  "type":0,
+  "volume":1.0,
+}

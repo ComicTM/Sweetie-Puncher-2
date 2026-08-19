@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Script1_1",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Script1_1",
+  "parent":{
+    "name":"UpgradeRoom",
+    "path":"folders/UpgradeRoom.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

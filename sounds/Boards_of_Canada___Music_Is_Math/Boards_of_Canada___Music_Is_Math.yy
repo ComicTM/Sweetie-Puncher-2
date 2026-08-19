@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"Boards_of_Canada___Music_Is_Math",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":89.28944,
+  "name":"Boards_of_Canada___Music_Is_Math",
+  "parent":{
+    "name":"Sweetie Puncher 2",
+    "path":"Sweetie Puncher 2.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Boards_of_Canada___Music_Is_Math.mp3",
+  "type":1,
+  "volume":0.08,
+}

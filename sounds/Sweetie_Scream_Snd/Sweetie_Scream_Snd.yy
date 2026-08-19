@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"Sweetie_Scream_Snd",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":2.871542,
+  "name":"Sweetie_Scream_Snd",
+  "parent":{
+    "name":"Death Animation",
+    "path":"folders/Death Animation.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"Sweetie_Scream_Snd.mp3",
+  "type":0,
+  "volume":1.0,
+}
